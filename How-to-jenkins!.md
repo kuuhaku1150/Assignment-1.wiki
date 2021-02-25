@@ -12,4 +12,23 @@ java -jar jenkins.war
 4. เปิด Browser ไปที่ http://localhost:8080/ และนำรหัสที่ได้จากข้อ 3 มากรอก 
 <img src="https://github.com/kuuhaku1150/Assignment-1/blob/main/image_jenkins/Capture18.PNG?raw=true" width="600">
 
+5. เลือก Install suggested plugins
+<img src="https://github.com/kuuhaku1150/Assignment-1/blob/main/image_jenkins/Capture19.PNG?raw=true" width="600">
+
+6. รอโหลดทุกอย่างเสร็จ
+<img src="https://github.com/kuuhaku1150/Assignment-1/blob/main/image_jenkins/Capture3.PNG?raw=true" width="600">
+
+7. สร้าง user ใหม่หรือใช้เป็น user admin ที่ jenkins มีมาให้แล้วก็ได้ (แต่ในที่นี้ใช้ user admin ที่ jenkins มีมาให้)
+<img src="https://github.com/kuuhaku1150/Assignment-1/blob/main/image_jenkins/Capture4.PNG?raw=true" width="600">
+
+8. กรอกลิ่้งค์ของ jenkins 
+<img src="https://github.com/kuuhaku1150/Assignment-1/blob/main/image_jenkins/Capture5.PNG?raw=true" width="600">
+
+9. Jenkins พร้อมใช้แล้ว กด Start using Jenkins เพื่อเริ่มใช้
+<img src="https://github.com/kuuhaku1150/Assignment-1/blob/main/image_jenkins/Capture6.PNG?raw=true" width="600">
+
+10. สามารถเข้าใช้ Jenkins ได้แล้วววว
+<img src="https://github.com/kuuhaku1150/Assignment-1/blob/main/image_jenkins/Capture7.PNG?raw=true" width="600">
+
+
 
