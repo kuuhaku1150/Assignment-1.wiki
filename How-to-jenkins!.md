@@ -1,0 +1,2 @@
+1. เข้าเว็บ https://www.jenkins.io/download/ เพื่อดาวน์โหลด jenkins
+<img src="https://github.com/kuuhaku1150/Assignment-1/blob/main/image_jenkins/Capture1.PNG?raw=true" width="600">
