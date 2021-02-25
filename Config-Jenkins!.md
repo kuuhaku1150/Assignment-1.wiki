@@ -1,5 +1,5 @@
 1. เข้าไปที่ Manage Jenkins
-<img src="https://github.com/kuuhaku1150/Assignment-1/blob/main/image_jenkins/Capture10.PNG?raw=true" width="600" height="500">
+<img src="https://github.com/kuuhaku1150/Assignment-1/blob/main/image_jenkins/Capture10.PNG?raw=true" width="300" height="500">
 
 2. เลือกไปที่ Manage Plugins 
 <img src="https://github.com/kuuhaku1150/Assignment-1/blob/main/image_jenkins/Capture8.PNG?raw=true" width="600">
