@@ -8,7 +8,7 @@
 <img src="https://github.com/kuuhaku1150/Assignment-1/blob/main/image_jenkins/Capture9.PNG?raw=true" width="600">
 
 4. เลือกไปที่ New Item
-<img src="https://github.com/kuuhaku1150/Assignment-1/blob/main/image_jenkins/Capture10.PNG?raw=true" width="600">
+<img src="https://github.com/kuuhaku1150/Assignment-1/blob/main/image_jenkins/Capture10.PNG?raw=true" width="300" height="500">
 
 5. ตั้งชื่อโปรเจคแล้วเลือกไปที่ Freestyle Project
 <img src="https://github.com/kuuhaku1150/Assignment-1/blob/main/image_jenkins/Capture11.PNG?raw=true" width="600">
