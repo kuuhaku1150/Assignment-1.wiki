@@ -5,3 +5,11 @@
  ```
 java -jar jenkins.war
  ```
+
+3. เมื่อรันคำสั่งเสร็จแล้วจะได้ password ซึ่ง user คือ admin ซึ่งรหัสผ่าน จะอยู่ที่ this pc -> disk c -> Users -> "name pc" -> .jenkins -> secrets -> initialAdminPassword
+<img src="https://github.com/kuuhaku1150/Assignment-1/blob/main/image_jenkins/Capture16.PNG?raw=true" width="600">
+
+4. เปิด Browser ไปที่ http://localhost:8080/ และนำรหัสที่ได้จากข้อ 3 มากรอก 
+<img src="https://github.com/kuuhaku1150/Assignment-1/blob/main/image_jenkins/Capture19.PNG?raw=true" width="600">
+
+
