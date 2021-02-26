@@ -11,5 +11,5 @@
 Hello World 
 My name is : Aran
 ID : 613020607-7
-<img src="https://github.com/kuuhaku1150/Assignment-1/blob/main/image_jenkins/Capture21.PNG?raw=true" width="300" height="500">
+<img src="https://github.com/kuuhaku1150/Assignment-1/blob/main/image_jenkins/Capture21.PNG?raw=true" width="600">
 
